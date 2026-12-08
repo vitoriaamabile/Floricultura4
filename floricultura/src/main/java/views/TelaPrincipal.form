@@ -55,7 +55,21 @@
                 <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="menuGerenciarFlorActionPerformed" />
               </Events>
             </MenuItem>
-          </SubComponents>
+          <MenuItem class="javax.swing.JMenuItem" name="menuGerenciarPedido">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="Pedido" />
+              </Properties>
+              <Events>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="menuGerenciarPedidoActionPerformed" />
+              </Events>
+            </MenuItem><MenuItem class="javax.swing.JMenuItem" name="menuGerenciarPedidoFlor">
+              <Properties>
+                <Property name="text" type="java.lang.String" value="PedidoFlor" />
+              </Properties>
+              <Events>
+                <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="menuGerenciarPedidoFlorActionPerformed" />
+              </Events>
+            </MenuItem></SubComponents>
         </Menu>
       </SubComponents>
     </Menu>

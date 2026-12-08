@@ -52,8 +52,7 @@ public class Flor {
         this.categoria = categoria;
     }
     
-        /* Os dois próximos métodos abaixo servem para poder comparar o Gênero do 
-       meuFilme (na TelaFilme com os objetos de Gênero do combobox de Gênero */
+        
     @Override
     public boolean equals(Object obj) {
         if (this == obj) {
@@ -63,11 +62,11 @@ public class Flor {
             return false;
         }
         Flor flor = (Flor) obj;
-        return this.id == flor.id; // visto que id é um identificador único para o Genero
+        return this.id == flor.id; 
     }
 
     @Override
     public int hashCode() {
-        return Objects.hash(id); // Utiliza o mesmo campo de comparação
+        return Objects.hash(id); 
     }
 }

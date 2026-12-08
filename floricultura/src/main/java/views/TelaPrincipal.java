@@ -35,6 +35,8 @@ public class TelaPrincipal extends javax.swing.JFrame {
         menuGerenciarCategoria = new javax.swing.JMenuItem();
         menuGerenciarFuncionario = new javax.swing.JMenuItem();
         menuGerenciarFlor = new javax.swing.JMenuItem();
+        menuGerenciarPedidoFlor = new javax.swing.JMenuItem();
+        menuGerenciarPedido = new javax.swing.JMenuItem();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setTitle("Floricultura");
@@ -95,6 +97,20 @@ public class TelaPrincipal extends javax.swing.JFrame {
             }
         });
         menuGerenciar.add(menuGerenciarFlor);
+        menuGerenciarPedidoFlor.setText("PedidoFlor");
+        menuGerenciarPedidoFlor.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                menuGerenciarPedidoFlorActionPerformed(evt);
+            }
+        });
+        menuGerenciar.add(menuGerenciarPedidoFlor);
+        menuGerenciarPedido.setText("Pedido");
+        menuGerenciarPedido.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                menuGerenciarPedidoActionPerformed(evt);
+            }
+        });
+        menuGerenciar.add(menuGerenciarPedido);
 
         jMenuBar1.add(menuGerenciar);
 
@@ -130,6 +146,12 @@ public class TelaPrincipal extends javax.swing.JFrame {
     private void menuGerenciarFlorActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_menuGerenciarFlorActionPerformed
         abrirTela(new TelaFlor());
     }//GEN-LAST:event_menuGerenciarFlorActionPerformed
+    private void menuGerenciarPedidoFlorActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_menuGerenciarPedidoFlorActionPerformed
+        abrirTela(new TelaPedidoFlor());
+    }//GEN-LAST:event_menuGerenciarPedidoFlorActionPerformed
+    private void menuGerenciarPedidoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_menuGerenciarPedidoActionPerformed
+        abrirTela(new TelaPedido());
+    }//GEN-LAST:event_menuGerenciarPedidoActionPerformed
 
     private void menuArquivoSairActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_menuArquivoSairActionPerformed
         dispose();
@@ -185,6 +207,8 @@ public class TelaPrincipal extends javax.swing.JFrame {
     private javax.swing.JMenuItem menuGerenciarCliente;
     private javax.swing.JMenuItem menuGerenciarFuncionario;
     private javax.swing.JMenuItem menuGerenciarFlor;
+    private javax.swing.JMenuItem menuGerenciarPedidoFlor;
+    private javax.swing.JMenuItem menuGerenciarPedido;
     private javax.swing.JDesktopPane painelPrincipal;
     // End of variables declaration//GEN-END:variables
 }
